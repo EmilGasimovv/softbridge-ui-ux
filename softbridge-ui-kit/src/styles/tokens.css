@@ -1,0 +1,20 @@
+:root {
+  --sb-bg: #FAF9F6;
+  --sb-surface: #FFFFFF;
+  --sb-surface-muted: #F3F1EC;
+  --sb-primary: #1B4332;
+  --sb-primary-hover: #143326;
+  --sb-accent: #B4652E;
+  --sb-accent-hover: #9A5423;
+  --sb-text: #18181B;
+  --sb-text-muted: #52525B;
+  --sb-border: rgba(24, 24, 27, 0.1);
+  --sb-radius-card: 1rem;
+  --sb-radius-btn: 0.75rem;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--sb-bg);
+  color: var(--sb-text);
+}
